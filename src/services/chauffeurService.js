@@ -5,6 +5,12 @@ export class chauffeurService {
         this.chauffeurs = chauffeursData;
 
     }
+
+    getALL() {
+        return this.chauffeurs;
+
+    }
 }
 
+export default new chauffeurService();
 

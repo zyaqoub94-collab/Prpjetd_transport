@@ -10,4 +10,4 @@ export const chauffeursData = [
 
 
 
-export const busData = [
+export const busData = [];
